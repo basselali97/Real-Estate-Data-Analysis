@@ -1,0 +1,645 @@
+link,adresse,rent,rooms,size,area,rent_range
+https://www.immowelt.de/expose/2ajgb56,Grünauer Straße 29,3699.0,4.0,157.83,Köpenick,over 3000
+https://www.immowelt.de/expose/2abgb56,Grünauer Straße 29,2999.0,3.0,116.66,Köpenick,2000 to 3000
+https://www.immowelt.de/expose/2a8gb56,Grünauer Straße 29,1399.0,2.0,58.91,Köpenick,1000 to 1500
+https://www.immowelt.de/expose/2a5gb56,Grünauer Straße 29,2499.0,3.0,98.6,Köpenick,2000 to 3000
+https://www.immowelt.de/expose/2axfb56,Grünauer Straße 29,1499.0,2.0,62.96,Köpenick,1000 to 1500
+https://www.immowelt.de/expose/2ak2a56,Grünauer Straße 29,2199.0,4.0,103.44,Köpenick,2000 to 3000
+https://www.immowelt.de/expose/27xsw57,Mühlenstraße 20,2030.0,2.0,55.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/25k6v5z,Mühlenstraße 20,1950.0,2.0,54.0,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/29t835s,Tempelhofer Ufer 12,1884.0,3.0,67.0,Kreuzberg,1500 to 2000
+https://www.immowelt.de/expose/28u6q5p,Großbeerenstraße 13,2950.0,3.0,115.0,Kreuzberg,2000 to 3000
+https://www.immowelt.de/expose/2vrtq47,Spandau,604.21,1.0,42.55,Spandau,600 to 1000
+https://www.immowelt.de/expose/2a8ta5d,Köpitzer Strasse 6,992.0,4.0,88.0,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/2acga5d,Köpitzer Straße 6,695.0,2.0,59.0,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/2ayh85d,Mitte,1400.0,2.0,67.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/2ann55d,Guerickestraße 7,700.0,2.0,89.0,Charlottenburg,600 to 1000
+https://www.immowelt.de/expose/2ak955d,Weißenstadter Ring 20,487.25,2.5,69.31,Spandau,below 600
+https://www.immowelt.de/expose/2abz45d,Raschdorffstr. 88,461.78,2.0,55.77,Reinickendorf,below 600
+https://www.immowelt.de/expose/2aty45d,Spreestraße 8a,399.0,1.0,19.0,Niederschöneweide,below 600
+https://www.immowelt.de/expose/2amvs5c,Stargarder Str. 73,1520.0,1.0,55.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/2ahqs5c,Mainzer Str. 36,1940.0,3.0,96.0,Neukölln,1500 to 2000
+https://www.immowelt.de/expose/2a84f5c,Kaiser-Friedrich-Straße 72,1600.0,2.0,54.0,Charlottenburg,1500 to 2000
+https://www.immowelt.de/expose/29ktk5y,Brandenburgische Straße 53,2100.0,3.0,104.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2ak8j5b,Friedrichshain,1300.0,1.0,55.0,Friedrichshain,1000 to 1500
+https://www.immowelt.de/expose/2ajza5b,Joachim-Friedrich-Str. 57,1850.0,1.0,50.0,Halensee,1500 to 2000
+https://www.immowelt.de/expose/28sgx5e,Ehrenbergstr. 5,2800.0,3.0,93.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/2av955d,Ziekowstraße 112,431.98,1.0,31.67,Tegel,below 600
+https://www.immowelt.de/expose/29sj55m,Schöneberg,890.0,2.0,60.0,Schöneberg,600 to 1000
+https://www.immowelt.de/expose/2afu45a,Mitte,3120.0,2.0,62.0,Mitte,over 3000
+https://www.immowelt.de/expose/29rpw5e,Spandau,890.0,1.0,17.0,Spandau,600 to 1000
+https://www.immowelt.de/expose/28txw5g,Jablonskistr 5,2600.0,3.0,110.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2agd853,Gotenstr. 37,2000.0,3.0,80.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/29qxm5n,Am Dachsbau 58,1550.0,4.5,121.0,Heiligensee,1500 to 2000
+https://www.immowelt.de/expose/2afm457,Grünau,1277.0,1.5,71.8,Grünau,1000 to 1500
+https://www.immowelt.de/expose/2aq5r56,Heinrich-Roller-Straße 14,2100.0,2.0,87.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2at8956,Johann Landefeldt Str. 1,1035.0,2.0,50.68,Kladow,1000 to 1500
+https://www.immowelt.de/expose/2axt756,Carl-Spindler Str. 11,2292.0,3.0,131.0,Köpenick,2000 to 3000
+https://www.immowelt.de/expose/2a3t356,An der Dahme 6,1608.48,3.0,89.36,Grünau,1500 to 2000
+https://www.immowelt.de/expose/2a2t356,An der Dahme 6,737.07,1.0,40.61,Grünau,600 to 1000
+https://www.immowelt.de/expose/2axs356,An der Dahme 6,1493.45,4.0,87.85,Grünau,1000 to 1500
+https://www.immowelt.de/expose/2aps356,Gaffelsteig 2,925.07,2.0,51.97,Grünau,600 to 1000
+https://www.immowelt.de/expose/2a7ew55,Gaffelsteig 2,715.38,1.0,40.19,Grünau,600 to 1000
+https://www.immowelt.de/expose/29v365e,Müggelseedamm 270,8274.6,8.0,275.82,Friedrichshagen,over 3000
+https://www.immowelt.de/expose/29lyu5r,Heisenbergstraße 7,3940.0,4.0,118.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/29etb5r,Hedwig-Porschütz-Straße 8,2353.0,4.0,122.83,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2a5t356,An der Dahme 2,1223.81,3.0,74.17,Grünau,1000 to 1500
+https://www.immowelt.de/expose/2ats356,Gaffelsteig 2,1669.73,4.0,103.71,Grünau,1500 to 2000
+https://www.immowelt.de/expose/29d3b5b,Zerbster Str. 50,1999.8,4.5,165.0,Lichterfelde,1500 to 2000
+https://www.immowelt.de/expose/289kw5e,Skalitzer Str. 99,2970.0,4.0,150.0,Kreuzberg,2000 to 3000
+https://www.immowelt.de/expose/28uts5e,Stralauer Allee 13,2340.0,3.0,85.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/268ya5j,Skalitzer Str. 74 A,2250.0,2.0,77.0,Kreuzberg,2000 to 3000
+https://www.immowelt.de/expose/2854r5n,Beusselstraße 65,1740.0,2.0,74.0,Moabit,1500 to 2000
+https://www.immowelt.de/expose/28wcr5n,Beusselstraße 65,1770.0,2.0,76.0,Moabit,1500 to 2000
+https://www.immowelt.de/expose/292cj5m,Zähringerstraße 31,2670.0,3.0,107.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/28a6q5d,Beusselstraße 65,1700.0,2.0,69.0,Moabit,1500 to 2000
+https://www.immowelt.de/expose/296ej5m,Goebenstraße 15,1850.0,2.0,66.0,Schöneberg,1500 to 2000
+https://www.immowelt.de/expose/27ylv57,Krumme Str. 54,2330.0,3.0,78.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/27dk75n,Kurfürstendamm 110,1900.0,2.0,56.0,Halensee,1500 to 2000
+https://www.immowelt.de/expose/24n5q5t,Am Köllnischen Park 17,1980.0,2.0,55.0,Mitte,1500 to 2000
+https://www.immowelt.de/expose/2at5w5c,Chamissostraße 4,390.0,2.0,47.37,Spandau,below 600
+https://www.immowelt.de/expose/2aspz5b,Schlieperstr. 8,1006.0,3.0,98.34,Tegel,1000 to 1500
+https://www.immowelt.de/expose/2a3j959,Bahnhofstraße 16,1600.0,3.0,100.75,Köpenick,1500 to 2000
+https://www.immowelt.de/expose/2ak6z58,Wulffstraße 14,1952.0,4.0,115.0,Steglitz,1500 to 2000
+https://www.immowelt.de/expose/2a6rj58,Unter den Linden 39,2364.0,2.0,78.8,Mitte,2000 to 3000
+https://www.immowelt.de/expose/29nrv5j,Dahlem,3100.0,5.0,185.0,Dahlem,over 3000
+https://www.immowelt.de/expose/29td35h,Pankow,4850.0,5.0,217.5,Pankow,over 3000
+https://www.immowelt.de/expose/2yljk48,Friedenau,2085.0,4.0,107.0,Friedenau,2000 to 3000
+https://www.immowelt.de/expose/2tgcx42,Brandenburgische Str. 20,2145.36,3.0,89.39,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2anae5d,Wilmersdorf,800.0,1.5,50.0,Wilmersdorf,600 to 1000
+https://www.immowelt.de/expose/2a2ed5d,Holtzendorffstr. 13,1500.0,2.0,62.0,Charlottenburg,1500 to 2000
+https://www.immowelt.de/expose/2abwb5d,Hermannstraße 137,614.86,2.0,65.76,Neukölln,600 to 1000
+https://www.immowelt.de/expose/2aeea5d,Fähenweg 3,1116.0,2.0,61.89,Grünau,1000 to 1500
+https://www.immowelt.de/expose/2abv85d,Lehrter Str. 25,1500.0,2.0,57.7,Moabit,1500 to 2000
+https://www.immowelt.de/expose/2a2b75d,Hofzeichendamm 31,471.48,2.0,51.36,Karow,below 600
+https://www.immowelt.de/expose/2ag975d,Pfannschmidtstraße 41,749.0,2.0,61.89,Karow,600 to 1000
+https://www.immowelt.de/expose/2awx55d,Altglienicke,569.0,1.0,38.0,Altglienicke,below 600
+https://www.immowelt.de/expose/2anu55d,Bernauer Straße 118,899.0,2.0,65.85,Tegel,600 to 1000
+https://www.immowelt.de/expose/2akr55d,Kanalstraße 136,899.0,2.0,64.35,Rudow,600 to 1000
+https://www.immowelt.de/expose/29f9c5z,Pembabogen 17,1400.0,2.0,79.2,Spandau,1000 to 1500
+https://www.immowelt.de/expose/2azhq57,Schöneberg,2100.0,1.0,74.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/2axpq57,Viktoria-Luise-Platz 4 4,2000.0,2.0,50.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/2agyy5c,Niederschönhausen,1430.0,3.0,95.12,Niederschönhausen,1000 to 1500
+https://www.immowelt.de/expose/2a2jm5b,Gierkezeile 21,1250.0,3.0,76.0,Charlottenburg,1000 to 1500
+https://www.immowelt.de/expose/2as9y5c,Derfflingerstraße 16,1150.0,2.0,82.87,Tiergarten,1000 to 1500
+https://www.immowelt.de/expose/2ahdz5c,Steinkleeweg 8,970.0,2.0,60.39,Rosenthal,600 to 1000
+https://www.immowelt.de/expose/2auww5c,Spandau,1150.0,2.5,66.0,Spandau,1000 to 1500
+https://www.immowelt.de/expose/2ax9v5c,Kreuzberg,630.0,1.0,39.5,Kreuzberg,600 to 1000
+https://www.immowelt.de/expose/2a97v5c,Pankow,1400.0,2.0,45.0,Pankow,1000 to 1500
+https://www.immowelt.de/expose/2atps5c,Regattastraße 69,705.3,3.0,66.79,Grünau,600 to 1000
+https://www.immowelt.de/expose/2a5yr5c,Müggelseedamm 219,827.64,2.0,68.97,Friedrichshagen,600 to 1000
+https://www.immowelt.de/expose/2avqr5c,Blankenfelder Straße 63,1099.0,3.0,76.96,Französisch Buchholz,1000 to 1500
+https://www.immowelt.de/expose/2aef957,Lemkestrasse 200a,2620.0,5.0,131.0,Mahlsdorf,2000 to 3000
+https://www.immowelt.de/expose/2acam5c,Wedding,1780.11,2.0,65.93,Wedding,1500 to 2000
+https://www.immowelt.de/expose/2a2yk5c,Siemensstadt,1900.0,4.0,94.0,Siemensstadt,1500 to 2000
+https://www.immowelt.de/expose/2auhh5c,Pichelsdorfer 106,360.0,2.0,51.48,Spandau,below 600
+https://www.immowelt.de/expose/2a5bj5c,Am Weinhang 9,4325.0,3.0,173.0,Kreuzberg,over 3000
+https://www.immowelt.de/expose/2a9hc5c,Gartenstr. 35,785.0,2.0,60.43,Französisch Buchholz,600 to 1000
+https://www.immowelt.de/expose/2ay3j5c,Schützenstraße 41,2600.0,3.0,115.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2sn644h,Gleimstr. 18,2150.0,2.0,97.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2ah3c5c,Wilmersdorf,2150.0,2.0,65.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2alhb5c,Alle der Kosmonauten 17a,1400.0,3.0,105.0,Alt-Hohenschönhausen,1000 to 1500
+https://www.immowelt.de/expose/2a25b5c,Lauberhornweg 27,999.0,3.0,80.2,Mariendorf,600 to 1000
+https://www.immowelt.de/expose/29rnx5l,Johannisthaler Chaussee 433,610.0,1.0,15.0,Gropiusstadt,600 to 1000
+https://www.immowelt.de/expose/2abu75c,Zehlendorf,1100.0,1.5,42.0,Zehlendorf,1000 to 1500
+https://www.immowelt.de/expose/2aya45c,Mitte,862.0,2.0,46.04,Mitte,600 to 1000
+https://www.immowelt.de/expose/2act35c,Pankow,1921.56,3.0,92.65,Pankow,1500 to 2000
+https://www.immowelt.de/expose/2amtz5b,Ahrenshooper Straße 6,499.0,1.0,37.03,Neu-Hohenschönhausen,below 600
+https://www.immowelt.de/expose/2a5rz5b,Rhinstraße 1,1099.0,4.0,101.16,Friedrichsfelde,1000 to 1500
+https://www.immowelt.de/expose/2abfz5b,Eichhorster Straße 14,1144.0,3.0,88.0,Marzahn,1000 to 1500
+https://www.immowelt.de/expose/2awey5b,Mitte,2400.0,2.0,80.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2ajdx5b,Mitte,2600.0,3.0,77.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2afuw5b,Kastanienallee 117,499.0,1.0,30.62,Hellersdorf,below 600
+https://www.immowelt.de/expose/2a5uw5b,Zossener Straße 170,689.0,3.0,55.84,Hellersdorf,600 to 1000
+https://www.immowelt.de/expose/2autw5b,Kastanienallee 52,689.0,3.0,54.5,Hellersdorf,600 to 1000
+https://www.immowelt.de/expose/2adlw5b,Rudow,970.0,1.5,45.0,Rudow,600 to 1000
+https://www.immowelt.de/expose/2amnw5b,Mitte,2500.0,2.0,68.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2asr65d,Mitte,2720.0,2.0,69.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/29b9z5x,Mitte,1150.0,2.0,46.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/28h755k,Ilmenauer Straße 4,2000.0,4.0,115.0,Schmargendorf,2000 to 3000
+https://www.immowelt.de/expose/2azza5d,Oberschöneweide,614.0,1.0,18.5,Oberschöneweide,600 to 1000
+https://www.immowelt.de/expose/2atza5d,Marienfelde,1344.0,2.0,63.0,Marienfelde,1000 to 1500
+https://www.immowelt.de/expose/2an2b5d,Oberschöneweide,586.0,1.0,10.2,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2ah2b5d,Oberschöneweide,591.0,1.0,11.4,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2ag2b5d,Köpenick,896.0,1.0,32.0,Köpenick,600 to 1000
+https://www.immowelt.de/expose/2ajza5d,Köpenick,900.0,1.0,33.0,Köpenick,600 to 1000
+https://www.immowelt.de/expose/2amyk5b,Friedrichshain,2200.0,2.0,91.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/2amgk5b,Bentschener Weg 16,1600.0,3.0,102.0,Biesdorf,1500 to 2000
+https://www.immowelt.de/expose/2a48k5b,Wilmersdorf,2800.0,5.0,180.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2aenj5b,Prenzlauer Berg,1550.0,2.0,64.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/2anzh5b,Neukölln,550.0,2.0,57.0,Neukölln,below 600
+https://www.immowelt.de/expose/2amzh5b,Kreuzberg,650.0,1.0,31.0,Kreuzberg,600 to 1000
+https://www.immowelt.de/expose/2azph5b,Moabit,350.0,2.0,46.0,Moabit,below 600
+https://www.immowelt.de/expose/2a2wg5b,Westend,1700.0,3.0,97.0,Westend,1500 to 2000
+https://www.immowelt.de/expose/2a2vk55,Uhlandstr. 145,2125.0,3.0,125.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/29mkb5x,Steglitz,1600.0,1.5,58.0,Steglitz,1500 to 2000
+https://www.immowelt.de/expose/2aajl55,Spandau,1150.0,2.5,63.0,Spandau,1000 to 1500
+https://www.immowelt.de/expose/2ayj45b,Schöneberg,1100.0,3.5,93.0,Schöneberg,1000 to 1500
+https://www.immowelt.de/expose/2ayg45b,Wißlerstraße 13,2210.0,3.5,130.0,Friedrichshagen,2000 to 3000
+https://www.immowelt.de/expose/2abg45b,Semmelweisstraße 26,1085.0,2.0,34.25,Altglienicke,1000 to 1500
+https://www.immowelt.de/expose/2am645b,Reinickendorf,800.0,2.0,51.0,Reinickendorf,600 to 1000
+https://www.immowelt.de/expose/2avs25b,Siemensstadt,800.0,3.5,100.0,Siemensstadt,600 to 1000
+https://www.immowelt.de/expose/2a6d25b,Adlershof,1235.0,4.0,112.0,Adlershof,1000 to 1500
+https://www.immowelt.de/expose/2agza5d,Moabit,898.0,1.0,22.35,Moabit,600 to 1000
+https://www.immowelt.de/expose/2a3qx5a,Prenzlauer Berg,3200.0,4.0,160.53,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/2akjx5a,Bennigsenstr. 00,2250.0,5.0,145.0,Friedenau,2000 to 3000
+https://www.immowelt.de/expose/2agrw5a,Parrisiusstr. 34,1040.0,2.0,80.0,Köpenick,1000 to 1500
+https://www.immowelt.de/expose/2alrw5a,Grunewald,3000.0,3.0,116.0,Grunewald,over 3000
+https://www.immowelt.de/expose/2adlw5a,Friedrichshain,700.0,1.0,34.0,Friedrichshain,600 to 1000
+https://www.immowelt.de/expose/2axxu5a,Rothenburgstr. 45,2190.0,5.0,147.5,Steglitz,2000 to 3000
+https://www.immowelt.de/expose/2awvt5a,Reinickendorf,1600.0,4.0,95.0,Reinickendorf,1500 to 2000
+https://www.immowelt.de/expose/27zcz5n,Wilhelmshavener Str. 18,1300.0,2.0,41.0,Moabit,1000 to 1500
+https://www.immowelt.de/expose/2au9t5a,Kreuzberg,300.0,1.0,28.0,Kreuzberg,below 600
+https://www.immowelt.de/expose/2arvs5a,Friedrichshain,850.0,2.0,65.0,Friedrichshain,600 to 1000
+https://www.immowelt.de/expose/2apps5a,Schönhauser Allee 56,2480.4,4.0,124.02,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2ah5l59,Fritz-Erler-Allee 57,2542.32,4.0,115.56,Buckow,2000 to 3000
+https://www.immowelt.de/expose/2awtq5a,Wedding,562.0,2.0,55.0,Wedding,below 600
+https://www.immowelt.de/expose/2ak7n5a,Mitte,2274.0,3.5,130.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2aehm5a,Eichhorster Straße 14,996.8,2.0,71.0,Marzahn,600 to 1000
+https://www.immowelt.de/expose/2a3rk5a,Mitte,2490.0,3.0,90.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2acxg5a,Steglitz,1400.0,1.0,49.0,Steglitz,1000 to 1500
+https://www.immowelt.de/expose/28feq5f,Biesdorf,1600.0,2.5,102.0,Biesdorf,1500 to 2000
+https://www.immowelt.de/expose/29xmt5v,Parkvierteralle Kladow  Berlini 61,2350.0,3.0,81.5,Spandau,2000 to 3000
+https://www.immowelt.de/expose/2a3vd5a,Parkstr. 89 D,1200.0,2.0,62.0,Pankow,1000 to 1500
+https://www.immowelt.de/expose/2alpv59,Gropiusstadt,1200.0,3.0,87.0,Gropiusstadt,1000 to 1500
+https://www.immowelt.de/expose/2a4895a,Menzelstraße 7,3500.0,3.0,110.0,Grunewald,over 3000
+https://www.immowelt.de/expose/2azu85a,Schöneberg,1430.0,3.0,89.0,Schöneberg,1000 to 1500
+https://www.immowelt.de/expose/2auu85a,Pankow,354.0,2.0,50.0,Pankow,below 600
+https://www.immowelt.de/expose/2aju85a,Zehlendorf,556.0,2.0,51.0,Zehlendorf,below 600
+https://www.immowelt.de/expose/2apt85a,Mitte,1900.0,3.0,115.0,Mitte,1500 to 2000
+https://www.immowelt.de/expose/2azs85a,Neukölln,600.0,3.0,69.0,Neukölln,600 to 1000
+https://www.immowelt.de/expose/2aqs85a,Buckow,356.0,2.0,63.0,Buckow,below 600
+https://www.immowelt.de/expose/2ans85a,Neukölln,500.0,2.0,55.0,Neukölln,below 600
+https://www.immowelt.de/expose/2aqr85a,Wilmersdorf,1200.0,2.0,50.0,Wilmersdorf,1000 to 1500
+https://www.immowelt.de/expose/2agr85a,Mitte,1000.0,2.0,68.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/2a7r85a,Friedrichshain,1085.0,2.0,48.0,Friedrichshain,1000 to 1500
+https://www.immowelt.de/expose/2akq85a,Niederschöneweide,1023.0,3.0,84.0,Niederschöneweide,1000 to 1500
+https://www.immowelt.de/expose/2ahq85a,Weißensee,430.0,2.0,45.0,Weißensee,below 600
+https://www.immowelt.de/expose/2a5q85a,Alt-Treptow,380.0,1.0,35.0,Alt-Treptow,below 600
+https://www.immowelt.de/expose/2a2q85a,Moabit,400.0,2.5,61.0,Moabit,below 600
+https://www.immowelt.de/expose/2anp85a,Neukölln,430.0,2.0,50.0,Neukölln,below 600
+https://www.immowelt.de/expose/2adp85a,Friedrichshain,595.0,2.0,50.0,Friedrichshain,below 600
+https://www.immowelt.de/expose/2a8p85a,Grunewald,551.0,3.0,83.0,Grunewald,below 600
+https://www.immowelt.de/expose/2a4p85a,Tempelhof,522.0,2.0,79.0,Tempelhof,below 600
+https://www.immowelt.de/expose/2a2p85a,Tempelhof,466.0,2.0,54.0,Tempelhof,below 600
+https://www.immowelt.de/expose/2avn85a,Gesundbrunnen,291.0,3.0,86.0,Gesundbrunnen,below 600
+https://www.immowelt.de/expose/2arf85a,Steglitz,347.0,2.0,50.0,Steglitz,below 600
+https://www.immowelt.de/expose/2agf85a,Friedrichshain,696.0,2.0,50.0,Friedrichshain,600 to 1000
+https://www.immowelt.de/expose/2a4f85a,Oberschöneweide,360.0,1.0,26.0,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2adb55a,Biesdorf,984.0,3.0,80.0,Biesdorf,600 to 1000
+https://www.immowelt.de/expose/2abz35a,Prenzlauer Berg,820.0,3.0,81.0,Prenzlauer Berg,600 to 1000
+https://www.immowelt.de/expose/2ahy35a,Neukölln,730.0,2.0,62.0,Neukölln,600 to 1000
+https://www.immowelt.de/expose/2aen35a,Rhinstraße 5,849.0,3.0,71.2,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/2a9g35a,Prenzlauer Berg,450.0,2.0,55.0,Prenzlauer Berg,below 600
+https://www.immowelt.de/expose/2aja35a,Ziegelstraße 24,3400.0,3.0,137.0,Mitte,over 3000
+https://www.immowelt.de/expose/2acsv59,Zehlendorf,437.0,2.0,46.0,Zehlendorf,below 600
+https://www.immowelt.de/expose/2azqv59,Tempelhof,492.0,2.5,69.0,Tempelhof,below 600
+https://www.immowelt.de/expose/2a7qv59,Neukölln,440.0,2.0,55.0,Neukölln,below 600
+https://www.immowelt.de/expose/2aujv59,Teichmummelring 57,2150.0,3.0,118.0,Grünau,2000 to 3000
+https://www.immowelt.de/expose/2aqgv59,Schöneberg,1446.3,2.0,48.21,Schöneberg,1000 to 1500
+https://www.immowelt.de/expose/29gcd5g,Prenzlauer Promenade 49E,1790.0,3.0,61.63,Heinersdorf,1500 to 2000
+https://www.immowelt.de/expose/2acnh59,Prenzlauer Berg,540.0,2.0,38.0,Prenzlauer Berg,below 600
+https://www.immowelt.de/expose/2aapg59,Zimmerstraße 93,1950.0,2.0,65.8,Mitte,1500 to 2000
+https://www.immowelt.de/expose/2ac8g59,Berlin-Wilmersdorf (Wilmersdorf),2800.0,3.0,106.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2ab6b59,Lichtenrade,2100.0,5.5,115.0,Lichtenrade,2000 to 3000
+https://www.immowelt.de/expose/2azga59,Halensee,700.0,2.0,52.0,Halensee,600 to 1000
+https://www.immowelt.de/expose/26ngt54,Neukölln,2140.0,3.0,89.0,Neukölln,2000 to 3000
+https://www.immowelt.de/expose/2avw759,Berlin Prenzlauer Berg (Prenzlauer Berg),6000.0,5.5,268.29,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/2ap3759,Friedenau,1700.0,5.0,157.46,Friedenau,1500 to 2000
+https://www.immowelt.de/expose/2aak459,Arnouxstraße 25,1099.0,3.0,74.23,Französisch Buchholz,1000 to 1500
+https://www.immowelt.de/expose/2af4459,Blankenfelder Straße 36,1015.0,4.0,95.71,Französisch Buchholz,1000 to 1500
+https://www.immowelt.de/expose/2agh359,Küstriner Straße 27,1047.0,2.0,62.48,Alt-Hohenschönhausen,1000 to 1500
+https://www.immowelt.de/expose/2aab359,Schöneberg,2995.0,3.0,110.97,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/2a29359,Schweizer Tal 9,636.0,2.0,63.34,Französisch Buchholz,600 to 1000
+https://www.immowelt.de/expose/2anez58,Mühlenstr. 10a,852.0,2.0,52.29,Lankwitz,600 to 1000
+https://www.immowelt.de/expose/2aml65a,Rückerstraße 4,4450.0,2.0,170.0,Mitte,over 3000
+https://www.immowelt.de/expose/2afxh58,Reinickendorf,1179.8,2.0,62.0,Reinickendorf,1000 to 1500
+https://www.immowelt.de/expose/2ad2b5d,Köpenick,749.0,1.0,36.0,Köpenick,600 to 1000
+https://www.immowelt.de/expose/2avza5d,Oberschöneweide,748.0,1.0,18.6,Oberschöneweide,600 to 1000
+https://www.immowelt.de/expose/2akdn58,Zimmerstraße 97D,4200.0,5.0,206.76,Mitte,over 3000
+https://www.immowelt.de/expose/2avkl58,Wilmersdorf,600.0,2.0,57.0,Wilmersdorf,600 to 1000
+https://www.immowelt.de/expose/2ayya5d,Marienfelde,1150.8,2.0,52.0,Marienfelde,1000 to 1500
+https://www.immowelt.de/expose/2a4kk58,Kalvinistenweg 51,723.0,3.0,71.99,Französisch Buchholz,600 to 1000
+https://www.immowelt.de/expose/2adrj58,Kalvinistenweg 37,845.0,3.0,84.1,Französisch Buchholz,600 to 1000
+https://www.immowelt.de/expose/2a8pa58,Niederschöneweide,972.0,3.0,81.0,Niederschöneweide,600 to 1000
+https://www.immowelt.de/expose/2aeha58,Neukölln,1000.0,3.0,86.0,Neukölln,1000 to 1500
+https://www.immowelt.de/expose/2auaa58,Lichterfelde,524.0,2.0,50.0,Lichterfelde,below 600
+https://www.immowelt.de/expose/29jf85v,Schöneberg,580.0,1.0,35.0,Schöneberg,below 600
+https://www.immowelt.de/expose/2ap8858,Langestr. 74,2794.0,4.0,127.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/2agw758,Zimmerstraße 98B,3300.0,6.0,158.6,Mitte,over 3000
+https://www.immowelt.de/expose/2aqp758,Sterndamm 125,548.55,2.0,66.58,Johannisthal,below 600
+https://www.immowelt.de/expose/2a25558,Albertinenstrasse 3,1300.0,3.0,74.0,Weißensee,1000 to 1500
+https://www.immowelt.de/expose/2atrm58,Jägerstraße 41,19500.0,8.0,720.0,Mitte,over 3000
+https://www.immowelt.de/expose/2aknj57,Witzlebenstraße 25,2640.0,2.0,126.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/2a2m25c,Prenzlauer Berg,950.0,2.0,43.0,Prenzlauer Berg,600 to 1000
+https://www.immowelt.de/expose/2akfe57,Groß-Berliner-Damm 120 a,898.91,2.0,66.0,Adlershof,600 to 1000
+https://www.immowelt.de/expose/28zhr5u,Spießweg 102,1800.0,3.5,95.0,Wittenau,1500 to 2000
+https://www.immowelt.de/expose/2a9zy56,Nikolassee,5900.0,7.0,253.0,Nikolassee,over 3000
+https://www.immowelt.de/expose/2atvy56,Schmargendorf,10500.0,6.0,248.0,Schmargendorf,over 3000
+https://www.immowelt.de/expose/2azby56,Schmargendorf,8500.0,4.0,197.0,Schmargendorf,over 3000
+https://www.immowelt.de/expose/2apby56,Charlottenburg,3750.0,3.0,100.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2abku56,Mahlsdorfer Str. 96B,490.0,2.0,49.94,Köpenick,below 600
+https://www.immowelt.de/expose/2a4xa5d,Oberschöneweide,548.0,1.0,18.5,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2ajrp5c,Schustherusstr. 14,950.0,1.5,42.0,Charlottenburg,600 to 1000
+https://www.immowelt.de/expose/2a4lf56,Fürstenwalder Damm 431,799.0,2.0,59.91,Friedrichshagen,600 to 1000
+https://www.immowelt.de/expose/2ayef56,Weißensee,957.0,2.0,43.5,Weißensee,600 to 1000
+https://www.immowelt.de/expose/2a37f56,Johannes-Itten-Straße 7,1103.0,2.0,50.1,Weißensee,1000 to 1500
+https://www.immowelt.de/expose/2at2f56,Luther Strasse 7 7a-c,859.09,3.0,90.43,Spandau,600 to 1000
+https://www.immowelt.de/expose/2arue56,Luther Strasse 7 7a-c,852.63,3.0,89.75,Spandau,600 to 1000
+https://www.immowelt.de/expose/2a6uh58,Kurfürstendamm 130,2485.15,3.0,108.05,Halensee,2000 to 3000
+https://www.immowelt.de/expose/2adx956,Voltairestraße 11,2802.0,3.0,106.26,Mitte,2000 to 3000
+https://www.immowelt.de/expose/29ujp5s,Varziner Strasse 16,2912.0,4.0,104.0,Friedenau,2000 to 3000
+https://www.immowelt.de/expose/2a3j456,Feurigstraße 16,2200.0,5.0,166.6,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/2ar5256,Oberwallstraße 21,12000.0,5.0,403.0,Mitte,over 3000
+https://www.immowelt.de/expose/2aqyz55,Johannes-Itten-Straße 4,1385.0,2.0,62.93,Weißensee,1000 to 1500
+https://www.immowelt.de/expose/2a7sz55,Spichernstraße 9,2600.0,3.0,104.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2avqs55,Mitte,3100.0,3.0,120.0,Mitte,over 3000
+https://www.immowelt.de/expose/2armg55,Mitte,2426.07,3.0,159.4,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2artx54,Gustav-Tempel-Straße 8,2839.0,3.0,109.2,Lichtenberg,2000 to 3000
+https://www.immowelt.de/expose/2ahtw54,Gustav-Tempel-Straße 6,2145.0,3.0,82.5,Lichtenberg,2000 to 3000
+https://www.immowelt.de/expose/27yal59,Lynarstraße 35 13585 Berlin,1200.0,2.0,100.0,Spandau,1000 to 1500
+https://www.immowelt.de/expose/2axwa5d,Köpenick,799.0,1.0,36.0,Köpenick,600 to 1000
+https://www.immowelt.de/expose/2azwa5d,Oberschöneweide,542.0,1.0,19.7,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2agau54,Knorrpromenade 8,1750.0,2.0,68.0,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/2axpr54,Simon-Bolivar-Straße 26,899.0,2.0,66.04,Alt-Hohenschönhausen,600 to 1000
+https://www.immowelt.de/expose/2arzn54,Knesebeckstraße 12,4498.0,4.0,198.9,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2axza5d,Oberschöneweide,618.0,1.0,17.6,Oberschöneweide,600 to 1000
+https://www.immowelt.de/expose/2a4gh54,Ingrid-Reschke-Straße 5,2418.0,3.0,93.0,Lichtenberg,2000 to 3000
+https://www.immowelt.de/expose/2aamf54,Veitstr. 13 c,1071.6,1.5,35.72,Tegel,1000 to 1500
+https://www.immowelt.de/expose/2a4kf54,Boxhagener Str. 114,2650.0,3.0,108.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/2a6ff54,Rodenbergstraße 1,3080.0,3.0,116.0,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/2a9qe54,Rosa-Luxemburg-Straße 19,4000.0,4.0,131.0,Mitte,over 3000
+https://www.immowelt.de/expose/2af3z56,Charlottenburg,6500.0,4.0,174.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2aede54,Brusebergstraße 7C,694.46,2.0,61.84,Reinickendorf,600 to 1000
+https://www.immowelt.de/expose/2acde54,Greifstraße 13,1248.0,4.0,103.7,Johannisthal,1000 to 1500
+https://www.immowelt.de/expose/2ayr65d,Münchehagenstraße 62,770.21,4.0,85.43,Karow,600 to 1000
+https://www.immowelt.de/expose/2ayya54,Grunewald,7290.0,7.5,284.0,Grunewald,over 3000
+https://www.immowelt.de/expose/2adc254,Dennewitzstr. 42,2120.0,2.0,86.45,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/2a8wz53,Dennewitzstr. 41,2590.0,4.0,103.32,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/2a3mx53,Pufendorfstraße 4 4A-D,2340.0,3.0,83.45,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/2a5za5d,Oberschöneweide,599.0,1.0,12.0,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2afkw53,Wilhelm-Casper-Wegely-Platz 1,2950.0,3.0,74.0,Westend,2000 to 3000
+https://www.immowelt.de/expose/2a3xa5d,Oberschöneweide,546.0,1.0,12.0,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2avwa5d,Oberschöneweide,553.0,1.0,18.0,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2angw53,Winsstraße 53,2730.0,4.0,106.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2apfw53,Paul-Robeson-Straße 43,2380.0,3.0,104.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2acaw53,Heisenbergstraße 5,3690.0,4.0,113.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2aj6w53,Cotheniusstraße 17,2280.0,3.0,77.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2awxv53,Rodenbergstraße 1,3080.0,3.0,117.0,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/2axuv53,Rodenbergstraße 1,2030.0,2.0,69.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2aptv53,Rodenbergstraße 1,2900.0,5.0,129.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2amsv53,Karlsruher Str. 18b,3190.0,3.0,96.0,Halensee,over 3000
+https://www.immowelt.de/expose/2a6kv53,Genthiner Str. 51,2470.0,2.0,61.0,Tiergarten,2000 to 3000
+https://www.immowelt.de/expose/2agfr53,Berlin-Spandau (Spandau),3500.0,5.0,200.0,Spandau,over 3000
+https://www.immowelt.de/expose/2ab6b53,Friedrichshain,1665.0,2.0,56.0,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/2avde5c,Kerstenweg 2,995.0,3.0,96.39,Spandau,600 to 1000
+https://www.immowelt.de/expose/2aeza5d,Prenzlauer Berg,1426.0,2.0,53.6,Prenzlauer Berg,1000 to 1500
+https://www.immowelt.de/expose/2azl95d,Bernauer Straße 108,849.0,2.0,58.13,Tegel,600 to 1000
+https://www.immowelt.de/expose/2a47n52,Eichborndamm 84,720.0,2.5,83.0,Reinickendorf,600 to 1000
+https://www.immowelt.de/expose/2ah6l52,Am Tierpark 25,1080.0,1.0,34.0,Friedrichsfelde,1000 to 1500
+https://www.immowelt.de/expose/2tt4e4t,Reinbeckstraße 4-8,330.0,1.0,15.0,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2at2552,Wilmersdorf,2490.0,3.0,91.2,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2ada352,Pankow,1777.43,2.0,91.15,Pankow,1500 to 2000
+https://www.immowelt.de/expose/2a3p252,Landsberger Allee 20-22,2200.0,6.0,130.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/2a63z56,Charlottenburg,2300.0,2.0,83.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/29kbx5z,Röbellweg 2,2024.0,3.0,153.39,Buch,2000 to 3000
+https://www.immowelt.de/expose/2acwy56,Charlottenburg,2200.0,2.0,75.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/29wmv5z,Westend,1590.0,2.0,58.0,Westend,1500 to 2000
+https://www.immowelt.de/expose/29vkv5z,Ingeborg-Feustel-Straße 5,705.67,2.0,59.3,Hellersdorf,600 to 1000
+https://www.immowelt.de/expose/29rcu5z,Wallstraße 18,1850.0,2.0,63.7,Mitte,1500 to 2000
+https://www.immowelt.de/expose/2a6js56,Rhinstraße 7,849.0,3.0,71.2,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/2aes957,Berlin-Weißensee (Weißensee),1348.0,4.0,109.0,Weißensee,1000 to 1500
+https://www.immowelt.de/expose/2atya5d,Prenzlauer Berg,1485.0,2.0,53.6,Prenzlauer Berg,1000 to 1500
+https://www.immowelt.de/expose/2adza5d,Prenzlauer Berg,1475.0,2.0,55.28,Prenzlauer Berg,1000 to 1500
+https://www.immowelt.de/expose/29bec5z,Quartiersweg 4,1901.82,1.5,88.87,Schöneberg,1500 to 2000
+https://www.immowelt.de/expose/29rcc5z,Simon-Bolivar-Str. 3,900.0,2.0,53.7,Alt-Hohenschönhausen,600 to 1000
+https://www.immowelt.de/expose/29c795z,Uhlandstr. 61,2400.0,3.0,135.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2acb453,Charlottenburg,2500.0,3.0,70.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/29r8v5y,Kastanienallee 51,328.76,1.0,24.72,Hellersdorf,below 600
+https://www.immowelt.de/expose/2a2nd56,Steglitz,1890.0,3.0,104.0,Steglitz,1500 to 2000
+https://www.immowelt.de/expose/2a7za5d,Mitte,1397.0,2.0,49.26,Mitte,1000 to 1500
+https://www.immowelt.de/expose/2ap2b5d,Köpenick,798.0,1.0,29.0,Köpenick,600 to 1000
+https://www.immowelt.de/expose/2alxa5d,Friedrichsfelde,1547.0,3.0,71.87,Friedrichsfelde,1500 to 2000
+https://www.immowelt.de/expose/2ag2z56,Charlottenburg,2900.0,4.0,120.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/2auza5d,Mitte,2296.0,3.0,81.32,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2asya5d,Prenzlauer Berg,1487.0,2.0,52.53,Prenzlauer Berg,1000 to 1500
+https://www.immowelt.de/expose/2aauw5b,Havelländer Ring 51,849.0,4.0,81.4,Hellersdorf,600 to 1000
+https://www.immowelt.de/expose/29dcq5w,Mitte,3500.0,4.0,139.62,Mitte,over 3000
+https://www.immowelt.de/expose/29m8h5w,Schönhauser Allee 85,2100.0,2.0,73.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/29k7h5w,Rosenthaler Str. 44,2690.0,2.0,55.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/29a5h5w,Düppelstraße 28A,1190.0,1.0,37.0,Steglitz,1000 to 1500
+https://www.immowelt.de/expose/2984h5w,Beusselstraße 65,1740.0,2.0,74.0,Moabit,1500 to 2000
+https://www.immowelt.de/expose/2932h5w,Köpenicker Str. 79,1210.0,1.0,36.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/29ezg5w,Heisenbergstraße 5,3510.0,4.0,114.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/299wg5w,Kantstraße 105,3790.0,4.0,107.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2a22b5d,Mitte,1549.0,2.0,58.0,Mitte,1500 to 2000
+https://www.immowelt.de/expose/29ak95w,Charlottenburg,3100.0,3.0,130.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/29s885w,Schöneberg,4275.0,8.0,285.0,Schöneberg,over 3000
+https://www.immowelt.de/expose/2amf55a,Mitte,2500.0,3.0,90.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2a96p58,Charlottenburg,3250.0,4.0,133.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2adqe5c,Wilmersdorf,2100.0,3.0,85.86,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2abse5c,Wilmersdorf,2100.0,3.0,85.86,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2a5pe5c,Wilmersdorf,2100.0,3.0,85.86,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2apya5d,Prenzlauer Berg,1424.0,2.0,55.28,Prenzlauer Berg,1000 to 1500
+https://www.immowelt.de/expose/2arya5d,Prenzlauer Berg,1148.0,1.0,36.73,Prenzlauer Berg,1000 to 1500
+https://www.immowelt.de/expose/29wrp5v,Karlsruher strasse 18,4990.0,5.0,160.0,Halensee,over 3000
+https://www.immowelt.de/expose/2alya5d,Niederschönhausen,995.0,2.0,42.57,Niederschönhausen,600 to 1000
+https://www.immowelt.de/expose/29ycn5v,Dahlem,2500.0,3.0,164.0,Dahlem,2000 to 3000
+https://www.immowelt.de/expose/298p45v,Kaulsdorf,1233.0,1.0,12.0,Kaulsdorf,1000 to 1500
+https://www.immowelt.de/expose/2akza5d,Oberschöneweide,581.0,1.0,13.2,Oberschöneweide,below 600
+https://www.immowelt.de/expose/29h365x,Kastanienallee 51,344.79,1.0,27.91,Hellersdorf,below 600
+https://www.immowelt.de/expose/2aegz52,Moabit,750.0,1.0,22.35,Moabit,600 to 1000
+https://www.immowelt.de/expose/298y35u,Rudi-Arndt-Straße 14,3360.0,4.0,135.46,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/2aaya5d,Mitte,1413.0,2.0,47.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/2ayxa5d,Oberschöneweide,588.0,1.0,13.8,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2ajya5d,Oberschöneweide,639.0,1.0,22.4,Oberschöneweide,600 to 1000
+https://www.immowelt.de/expose/294lg5t,lentzeallee 15,6227.0,4.5,189.0,Dahlem,over 3000
+https://www.immowelt.de/expose/29l3e5t,Hauptstraße 81,895.0,1.0,26.84,Lichtenberg,600 to 1000
+https://www.immowelt.de/expose/2auwa5d,Mitte,1538.0,2.0,47.0,Mitte,1500 to 2000
+https://www.immowelt.de/expose/2anya5d,Oberschöneweide,573.0,1.0,17.8,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2atwy56,Charlottenburg,3900.0,4.0,152.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/29xmu5s,Marienbader Straße 9a,4150.0,4.0,123.0,Schmargendorf,over 3000
+https://www.immowelt.de/expose/29yzr5s,Neukölln,3258.0,4.0,181.95,Neukölln,over 3000
+https://www.immowelt.de/expose/2adyy5c,Potsdamer Str. 92,780.0,1.0,28.0,Tiergarten,600 to 1000
+https://www.immowelt.de/expose/29ham5s,Katharina-Boll-Dornberger-Strasse 24,1399.0,3.0,83.99,Adlershof,1000 to 1500
+https://www.immowelt.de/expose/296xk5s,Mitte,26500.0,4.0,270.0,Mitte,over 3000
+https://www.immowelt.de/expose/29rvk5s,Mitte,28500.0,4.0,295.0,Mitte,over 3000
+https://www.immowelt.de/expose/2ah9m5a,Große Hamburger Straße 18,3350.0,4.0,176.0,Mitte,over 3000
+https://www.immowelt.de/expose/294jh5s,Dennewitzstr. 43,2370.0,3.0,94.06,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/29rq25s,Grunewald,7500.0,3.0,250.16,Grunewald,over 3000
+https://www.immowelt.de/expose/294e25s,Tiergarten,1550.0,2.0,64.0,Tiergarten,1500 to 2000
+https://www.immowelt.de/expose/29xtz5r,Walkenrieder Straße 18,1350.0,2.0,55.0,Britz,1000 to 1500
+https://www.immowelt.de/expose/29e4v5r,Schönhauser Allee 85,2750.0,3.0,94.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/29r3v5r,Schönhauser Allee 85,2050.0,2.0,81.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/2992v5r,Stuttgarter Str. 13,1820.0,1.0,49.0,Neukölln,1500 to 2000
+https://www.immowelt.de/expose/29lzu5r,Weisestraße 51,1400.0,2.0,40.0,Neukölln,1000 to 1500
+https://www.immowelt.de/expose/29wxu5r,Zwinglistraße 34,2190.0,2.0,82.0,Moabit,2000 to 3000
+https://www.immowelt.de/expose/29ywu5r,Kurfürstendamm 167-168,1650.0,1.0,37.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/29tuu5r,Lydia-Rabinowitsch-Straße 26,2590.0,3.0,72.0,Moabit,2000 to 3000
+https://www.immowelt.de/expose/2ajgg59,Berlin-Köpenick (Köpenick),2040.0,3.0,120.0,Köpenick,2000 to 3000
+https://www.immowelt.de/expose/2arxy56,Wilmersdorf,1800.0,1.5,50.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/2a8vy56,Frohnau,3600.0,8.0,282.0,Frohnau,over 3000
+https://www.immowelt.de/expose/29mvz5q,Stegerwaldstraße 40,1700.0,3.0,74.0,Marienfelde,1500 to 2000
+https://www.immowelt.de/expose/2apkb5c,Boxhagener Straße 76a,1958.25,2.0,73.12,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/2ayj85d,Schöneberg,1350.0,2.0,60.0,Schöneberg,1000 to 1500
+https://www.immowelt.de/expose/29mrp5q,Lentzeallee 15,6407.0,5.0,237.0,Dahlem,over 3000
+https://www.immowelt.de/expose/29e6k5q,Tiergarten,1550.0,2.0,64.0,Tiergarten,1500 to 2000
+https://www.immowelt.de/expose/297jf5q,Friedrichshain,1691.5,4.0,67.66,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/29xbf5q,Friedrichshain,1501.5,3.0,60.06,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/29f7f5q,Revaler Straße 17,1519.75,3.0,60.79,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/2a8ya5d,Friedrichsfelde,1548.0,3.0,72.56,Friedrichsfelde,1500 to 2000
+https://www.immowelt.de/expose/29k455q,Kurfürstendamm 167-168,2200.0,2.0,54.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/29x255q,Kurfürstendamm 167-168,1540.0,1.0,37.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/29jw35q,Altglienicke,2244.0,5.0,102.0,Altglienicke,2000 to 3000
+https://www.immowelt.de/expose/29yv25q,Kurfürstenstraße 43,2840.0,3.0,70.0,Tiergarten,2000 to 3000
+https://www.immowelt.de/expose/29jk45q,Mariendorf,1100.0,2.0,63.0,Mariendorf,1000 to 1500
+https://www.immowelt.de/expose/293qy5p,Kreuzberg,3850.0,5.0,150.0,Kreuzberg,over 3000
+https://www.immowelt.de/expose/2af2b5d,Oberschöneweide,563.0,1.0,11.8,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2acya5d,Friedrichsfelde,896.0,1.0,32.83,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/2956k5p,Hauptstraße 81,2055.0,4.0,94.37,Lichtenberg,2000 to 3000
+https://www.immowelt.de/expose/29u4k5p,Hauptstraße 81,1575.0,3.0,61.35,Lichtenberg,1500 to 2000
+https://www.immowelt.de/expose/29g3k5p,Hauptstraße 81,1455.0,2.0,54.06,Lichtenberg,1000 to 1500
+https://www.immowelt.de/expose/2922k5p,Hauptstraße 81,1055.0,1.0,29.22,Lichtenberg,1000 to 1500
+https://www.immowelt.de/expose/29byd5t,Hauptstraße 81,1075.0,1.0,38.67,Lichtenberg,1000 to 1500
+https://www.immowelt.de/expose/29hxd5t,Hauptstraße 81,990.0,1.0,30.54,Lichtenberg,600 to 1000
+https://www.immowelt.de/expose/29jx85p,Charlottenburg,1800.0,2.0,60.0,Charlottenburg,1500 to 2000
+https://www.immowelt.de/expose/29rs75p,Chausseestraße 92,1400.0,1.0,43.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/29ks75p,Friedrichstraße 213,1990.0,2.0,65.0,Kreuzberg,1500 to 2000
+https://www.immowelt.de/expose/29as75p,Heisenbergstraße 9,4100.0,4.0,116.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/29nr75p,Silbersteinstraße 36,1430.0,2.0,50.0,Neukölln,1000 to 1500
+https://www.immowelt.de/expose/29pm75p,Schlesingerstraße 8,4020.0,4.0,118.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/296f75p,Heisenbergstraße 9,3590.0,4.0,115.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/29e825p,Charlottenburg,2400.0,3.0,80.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/2ay2z56,Charlottenburg,2300.0,2.0,80.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/2a4xy56,Charlottenburg,2500.0,3.0,89.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/29yey5m,Friedrichshain,1650.0,2.0,66.0,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/2am3g59,Mahlsdorf (Mahlsdorf),2350.0,3.0,111.0,Mahlsdorf,2000 to 3000
+https://www.immowelt.de/expose/29nsd5m,Nestorstraße 53A,1400.0,1.0,31.0,Halensee,1000 to 1500
+https://www.immowelt.de/expose/29wqd5m,Detmolder Str. 19,2250.0,2.0,79.16,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/299sc5m,Blissestr. 68,2500.0,2.0,102.08,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/2awl45d,Exerzierstr. 29,597.9,1.0,39.86,Gesundbrunnen,below 600
+https://www.immowelt.de/expose/29l935m,Wilmersdorf,3276.0,7.0,182.0,Wilmersdorf,over 3000
+https://www.immowelt.de/expose/2aphy58,Mitte,3354.88,4.0,185.5,Mitte,over 3000
+https://www.immowelt.de/expose/2ap9y56,Friedenau,1650.0,2.0,58.0,Friedenau,1500 to 2000
+https://www.immowelt.de/expose/294fh5k,Mühlenstraße 20,2390.0,2.0,55.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/29gch5k,Boxhagener Str. 114,3190.0,3.0,108.0,Friedrichshain,over 3000
+https://www.immowelt.de/expose/299bh5k,Marienbader Str. 9,1470.0,2.0,40.0,Schmargendorf,1000 to 1500
+https://www.immowelt.de/expose/2aeby56,Konradshöhe,3250.0,4.0,145.0,Konradshöhe,over 3000
+https://www.immowelt.de/expose/2auxa5d,Friedrichsfelde,1616.0,3.0,66.5,Friedrichsfelde,1500 to 2000
+https://www.immowelt.de/expose/29qjx5j,Dahlem,1480.0,2.0,62.0,Dahlem,1000 to 1500
+https://www.immowelt.de/expose/29b2n5l,Grunewald,4700.0,4.0,145.0,Grunewald,over 3000
+https://www.immowelt.de/expose/2aapa5d,Kantstraße 126,9000.0,5.0,272.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2az8555,Hohenzollerndamm 57,1458.5,2.0,69.45,Schmargendorf,1000 to 1500
+https://www.immowelt.de/expose/2atxa5d,Oberschöneweide,552.0,1.0,18.5,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2ayey58,Mitte,3276.91,4.0,185.5,Mitte,over 3000
+https://www.immowelt.de/expose/2adcy58,Mitte,3464.94,4.0,190.2,Mitte,over 3000
+https://www.immowelt.de/expose/2afza5d,Friedrichsfelde,797.0,1.0,29.7,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/29x6z5z,Prenzlauer Berg,3320.0,8.0,158.25,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/2azxa5d,Alt-Treptow,1497.0,2.0,60.0,Alt-Treptow,1000 to 1500
+https://www.immowelt.de/expose/29uhl5g,Jahnstraße 15A,2000.0,2.0,56.0,Kreuzberg,2000 to 3000
+https://www.immowelt.de/expose/29vbl5g,Kurfürstendamm 167-168,1500.0,1.0,37.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/2982l5g,Lützowstraße 110,2660.0,3.0,74.0,Tiergarten,2000 to 3000
+https://www.immowelt.de/expose/29hxk5g,Mühlenstraße 20,2070.0,2.0,56.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/2agxa5d,Moabit,1255.0,2.0,46.5,Moabit,1000 to 1500
+https://www.immowelt.de/expose/29wtu5r,Friedrichsfelde,895.0,1.0,33.11,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/29gvv5f,Auerstraße 47,2070.0,2.0,65.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/29auv5f,Rosenthaler Str. 44,3010.0,2.0,69.0,Mitte,over 3000
+https://www.immowelt.de/expose/294su5f,Köpenicker Str. 79,1400.0,1.0,40.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/2972u5f,Steglitz,1600.0,2.0,57.0,Steglitz,1500 to 2000
+https://www.immowelt.de/expose/2a32z56,Grunewald,3500.0,3.0,213.0,Grunewald,over 3000
+https://www.immowelt.de/expose/2ag2753,Hilda-Geiringer-Weg 9,2520.0,2.0,99.0,Moabit,2000 to 3000
+https://www.immowelt.de/expose/2avdv5b,Nestorstr. 11,919.0,2.0,52.5,Halensee,600 to 1000
+https://www.immowelt.de/expose/2aexa5d,Oberschöneweide,563.0,1.0,17.3,Oberschöneweide,below 600
+https://www.immowelt.de/expose/293pd5e,Müggelseedamm 174 Berlin-Friedrichshagen (Friedrichshagen),1867.0,3.0,97.0,Friedrichshagen,1500 to 2000
+https://www.immowelt.de/expose/2a9su5a,Friedenau,1700.0,1.0,113.4,Friedenau,1500 to 2000
+https://www.immowelt.de/expose/296nd5j,Kolmarer Straße 6,3400.0,4.0,154.0,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/29dxk5d,Schönwalder Str. 87,1299.77,2.0,71.22,Spandau,1000 to 1500
+https://www.immowelt.de/expose/29bxk5d,Schönwalder Str. 87,1499.23,3.0,83.06,Spandau,1000 to 1500
+https://www.immowelt.de/expose/299xk5d,Schönwalder Str. 87,1599.9,3.0,97.14,Spandau,1500 to 2000
+https://www.immowelt.de/expose/298xk5d,Schönwalder Str. 87,1499.73,3.0,85.65,Spandau,1000 to 1500
+https://www.immowelt.de/expose/296lg5p,Dahlem,1455.0,2.0,107.5,Dahlem,1000 to 1500
+https://www.immowelt.de/expose/2a9ya5d,Friedrichsfelde,745.0,1.0,27.57,Friedrichsfelde,600 to 1000
+https://www.immowelt.de/expose/29eus5c,Dennewitzstr. 42,2010.0,2.0,71.96,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/29g9e5c,Köpenicker Str. 79,2690.0,3.0,102.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/29c8e5c,Arcostraße 3,1660.0,2.0,56.0,Charlottenburg,1500 to 2000
+https://www.immowelt.de/expose/29a7e5c,Wilhelmine-Gemberg-Weg 1,2550.0,3.0,67.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/29u6e5c,Nürnberger Str. 68,2350.0,2.0,58.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/29y5e5c,Rosenthaler Str. 45,4290.0,3.0,93.0,Mitte,over 3000
+https://www.immowelt.de/expose/2avxa5d,Oberschöneweide,573.0,1.0,17.0,Oberschöneweide,below 600
+https://www.immowelt.de/expose/29yxj5b,Lützowstraße 38,3040.0,3.0,75.0,Tiergarten,over 3000
+https://www.immowelt.de/expose/29h475b,Friedrichshain,3590.0,5.0,240.0,Friedrichshain,over 3000
+https://www.immowelt.de/expose/29qnp5a,Rodenbergstraße 1,1970.0,2.0,68.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/29v6m5a,Schönhauser Allee 85,1970.0,2.0,73.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/29jhl5a,Schönhauser Allee 85,2030.0,2.0,80.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/29n8c5a,Dennewitzstr. 43,2545.0,3.0,98.27,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/29u2w5z,Schulzendorfer Straße 23,2200.0,2.0,99.0,Gesundbrunnen,2000 to 3000
+https://www.immowelt.de/expose/29r6a5a,Eichhorster Straße 14,1776.0,4.0,111.0,Marzahn,1500 to 2000
+https://www.immowelt.de/expose/29qgr59,Sonnenallee 149,1460.0,2.0,51.0,Neukölln,1000 to 1500
+https://www.immowelt.de/expose/297er59,Rollbergstraße 1,1850.0,2.0,72.0,Neukölln,1500 to 2000
+https://www.immowelt.de/expose/2995r59,Schlesingerstraße 6,3000.0,3.0,87.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2942r59,Karl-Marx-Straße 190,2490.0,3.0,108.0,Neukölln,2000 to 3000
+https://www.immowelt.de/expose/2abxa5d,Oberschöneweide,550.0,1.0,18.9,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2ahw252,Pankow,1420.9,2.0,68.51,Pankow,1000 to 1500
+https://www.immowelt.de/expose/29h465q,Pankow,3641.43,4.0,149.3,Pankow,over 3000
+https://www.immowelt.de/expose/2azq65d,Mitte,2700.0,2.0,69.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/2aklx5c,Parkstraße 8,1260.0,2.0,64.61,Spandau,1000 to 1500
+https://www.immowelt.de/expose/2adya5d,Mitte,1586.0,2.0,57.73,Mitte,1500 to 2000
+https://www.immowelt.de/expose/2924b5s,Oberschöneweide,600.0,1.0,17.6,Oberschöneweide,600 to 1000
+https://www.immowelt.de/expose/2a7xa5d,Mitte,1687.0,2.0,57.73,Mitte,1500 to 2000
+https://www.immowelt.de/expose/2aqya5d,Oberschöneweide,554.0,1.0,17.7,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2a6xa5d,Oberschöneweide,557.0,1.0,17.0,Oberschöneweide,below 600
+https://www.immowelt.de/expose/2amxa5d,Moabit,863.0,1.0,22.35,Moabit,600 to 1000
+https://www.immowelt.de/expose/2a5xa5d,Moabit,1315.0,2.0,46.75,Moabit,1000 to 1500
+https://www.immowelt.de/expose/2a5x25c,Kastanienallee 72,499.0,1.0,34.38,Hellersdorf,below 600
+https://www.immowelt.de/expose/29g7w5n,Kladow,2150.0,4.0,107.73,Kladow,2000 to 3000
+https://www.immowelt.de/expose/2a8gm59,Lehrter Straße 24b,1345.0,1.0,29.0,Moabit,1000 to 1500
+https://www.immowelt.de/expose/29g5y5l,Karlshorst,2970.0,4.0,165.0,Karlshorst,2000 to 3000
+https://www.immowelt.de/expose/29qla53,Monbijoustraße 3/5,9850.0,8.0,375.0,Mitte,over 3000
+https://www.immowelt.de/expose/2a8by56,Hermsdorf,2600.0,3.0,233.0,Hermsdorf,2000 to 3000
+https://www.immowelt.de/expose/28z3u5y,Prenzlauer Promenade 49E,2000.0,3.0,87.08,Heinersdorf,2000 to 3000
+https://www.immowelt.de/expose/28yvk5x,Gabriel-Max-Straße 16,1120.0,1.0,31.0,Friedrichshain,1000 to 1500
+https://www.immowelt.de/expose/28cn35x,Dennewitzstr. 41,2655.0,4.0,103.32,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/28kc35x,Dennewitzstr. 42,1870.0,2.0,71.97,Schöneberg,1500 to 2000
+https://www.immowelt.de/expose/28n835x,Dennewitzstr. 42,2325.0,2.0,86.45,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/286du5w,Herrfurthstraße 29,1760.0,2.0,65.0,Neukölln,1500 to 2000
+https://www.immowelt.de/expose/28r9u5w,Hohenzollerndamm 71A,1400.0,1.0,42.0,Schmargendorf,1000 to 1500
+https://www.immowelt.de/expose/28h5u5w,Kurfürstendamm 167-168,1550.0,1.0,36.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/283y55w,Dennewitzstr. 43,2625.0,3.0,98.9,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/28ace5x,Müllerstr. 86D,306.89,1.0,41.76,Wedding,below 600
+https://www.immowelt.de/expose/28kaq5u,Lindower Straße 3 1. 1 18,7500.0,3.0,190.0,Wedding,over 3000
+https://www.immowelt.de/expose/28z5q5u,Lindower Straße 5 2. 2 18,3500.0,2.0,73.0,Wedding,over 3000
+https://www.immowelt.de/expose/29zvc5q,Mitte,1260.0,1.0,42.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/28btu5r,Torstraße 225C,1690.0,1.0,48.0,Mitte,1500 to 2000
+https://www.immowelt.de/expose/28rnu5r,Wollankstraße 13,1590.0,2.0,64.0,Pankow,1500 to 2000
+https://www.immowelt.de/expose/28mj55p,Kärntener Str. 4,1630.0,2.0,58.0,Schöneberg,1500 to 2000
+https://www.immowelt.de/expose/28y955p,Dennewitzstraße 40,2630.0,3.0,67.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/28bns5m,Breite Straße 42 A-B,679.0,1.0,31.0,Westend,600 to 1000
+https://www.immowelt.de/expose/28tes5m,Clayallee 336,709.0,1.0,36.0,Zehlendorf,600 to 1000
+https://www.immowelt.de/expose/2857x5l,Frankfurter Allee 84,2676.7,3.0,102.95,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/28rel5j,Fürstenwalder Damm 294,1350.0,2.0,66.22,Friedrichshagen,1000 to 1500
+https://www.immowelt.de/expose/287e55h,Stallschreiberstraße 17,3990.0,4.0,124.0,Kreuzberg,over 3000
+https://www.immowelt.de/expose/28cz45h,Rosenthaler Str. 44,3040.0,2.0,66.0,Mitte,over 3000
+https://www.immowelt.de/expose/29yfa53,Mitte,3500.0,4.0,139.62,Mitte,over 3000
+https://www.immowelt.de/expose/28bd85f,Rosenthaler Str. 44,2240.0,2.0,55.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/28q3w5e,Beusselstraße 65,1740.0,2.0,68.0,Moabit,1500 to 2000
+https://www.immowelt.de/expose/28v7u5e,Rosenthaler Str. 44,2090.0,1.0,43.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/28dru5d,Kurfürstendamm 167-168,1520.0,1.0,36.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/28ffs5d,Gartenstr. 6,1499.71,2.0,41.95,Zehlendorf,1000 to 1500
+https://www.immowelt.de/expose/28jlg5b,Schmöckwitz,1680.0,3.0,124.14,Schmöckwitz,1500 to 2000
+https://www.immowelt.de/expose/285rw59,Jägerstraße 34,17000.0,7.0,706.0,Mitte,over 3000
+https://www.immowelt.de/expose/2838q5u,Lindower Straße 5 5. 1 18,5000.0,2.0,122.0,Wedding,over 3000
+https://www.immowelt.de/expose/28g7959,Zwinglistraße 34,1990.0,3.0,78.0,Moabit,1500 to 2000
+https://www.immowelt.de/expose/282e658,Frankfurter Allee 12,1680.0,2.0,61.0,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/286s558,Auerstraße 47,1790.0,2.0,47.0,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/28sn558,Rosenthaler Str. 44,2950.0,2.0,62.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/286jv56,Nantesstraße 77,1249.0,4.0,85.1,Französisch Buchholz,1000 to 1500
+https://www.immowelt.de/expose/28au555,Frohnau,800.0,2.5,68.0,Frohnau,600 to 1000
+https://www.immowelt.de/expose/28fbx54,Zimmerstraße 97A,4200.0,5.0,206.76,Mitte,over 3000
+https://www.immowelt.de/expose/28z2y52,Ruppiner Chaussee 289,1749.0,2.0,85.02,Heiligensee,1500 to 2000
+https://www.immowelt.de/expose/28t2y52,Ratiborstr. 3,3850.0,4.0,164.43,Kreuzberg,over 3000
+https://www.immowelt.de/expose/28scw52,Winsstraße 26,1680.0,2.0,57.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/27p9z5z,Kurfürstenstraße 44,2800.0,3.0,71.0,Mariendorf,2000 to 3000
+https://www.immowelt.de/expose/274bm5v,Eylauer 13,2200.0,3.0,75.0,Kreuzberg,2000 to 3000
+https://www.immowelt.de/expose/256ar5g,Am Köllnischen Park 17,2150.0,2.0,65.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/27p6h56,Genthiner Strasse 49,3300.0,4.0,111.0,Tiergarten,over 3000
+https://www.immowelt.de/expose/27ze25w,Erich-Weinert-Straße 16,3150.0,2.0,75.0,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/25kdt5z,Mitte,2950.0,2.0,53.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/27ehp5j,Friedrichstraße 121,3100.0,2.0,138.0,Mitte,over 3000
+https://www.immowelt.de/expose/27drv5j,Hauptstraße 151,2650.0,4.0,92.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/276fs5q,Lützowstr. 111,1850.0,2.0,35.0,Tiergarten,1500 to 2000
+https://www.immowelt.de/expose/29csy56,Immanuelkirchstraße 23,1900.0,2.0,55.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/28q7k55,Mühlenstraße 20,2150.0,2.0,60.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/27cwb5y,Pettenkoferstraße 4,2950.0,3.0,106.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/29gzc5k,Duncker Str 23,2150.0,2.0,60.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/29jhc5k,Duncker Str 23,2250.0,2.0,60.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/28r9a5u,Templinerstr 15,2000.0,2.0,56.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/28dc85q,Manfred-von-Richthofen-Str. 28,1850.0,2.0,64.0,Tempelhof,1500 to 2000
+https://www.immowelt.de/expose/29gzc5k,Duncker Str 23,2150.0,2.0,60.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/289z252,Erich-Weinert-Straße 16,1870.0,2.0,50.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/28cd85q,Stargarder Strasse 73,3050.0,3.0,81.0,Prenzlauer Berg,over 3000
+https://www.immowelt.de/expose/26r9w5q,Kommandantenstr. 75,3100.0,3.0,86.0,Mitte,over 3000
+https://www.immowelt.de/expose/29csy56,Immanuelkirchstraße 23,1900.0,2.0,55.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/28q7k55,Mühlenstraße 20,2150.0,2.0,60.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/28lh65w,Düsseldorfer Str. 49,2600.0,3.0,97.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/28kj75p,Genthiner Straße 44,1700.0,2.0,50.0,Tiergarten,1500 to 2000
+https://www.immowelt.de/expose/27cwb5y,Pettenkoferstraße 4,2950.0,3.0,106.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/27jyd5w,Stralauer Allee 5,2200.0,2.0,63.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/29rsu5c,Simon-Dach-Straße 13,1950.0,1.0,76.0,Friedrichshain,1500 to 2000
+https://www.immowelt.de/expose/28qd45e,Eylauerstraße 13,1870.0,2.0,51.0,Kreuzberg,1500 to 2000
+https://www.immowelt.de/expose/288vw5z,Michaelkirchstraße 16,2800.0,3.0,95.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/25uhw5s,Am Köllnischen Park 11,2450.0,2.0,54.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/27akq5u,Wilhelmsaue 32,2350.0,2.0,85.0,Wilmersdorf,2000 to 3000
+https://www.immowelt.de/expose/284d75p,Stargarder Straße 73,1650.0,1.0,42.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/29rlm5j,Simon-Dach-Straße 13,3700.0,5.0,107.0,Friedrichshain,over 3000
+https://www.immowelt.de/expose/27bt95z,Goebenstraße 14,2070.0,3.0,60.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/29qdk5e,Duncker Str 23,2100.0,2.0,60.0,Prenzlauer Berg,2000 to 3000
+https://www.immowelt.de/expose/29pth5a,Simon-Dach-Straße 13,3100.0,1.0,76.0,Friedrichshain,over 3000
+https://www.immowelt.de/expose/28j3j5r,Stralauer Allee 17,3700.0,3.0,108.0,Friedrichshain,over 3000
+https://www.immowelt.de/expose/288h452,Erich-Weinert-Straße 16,1650.0,1.0,45.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/27dbe5w,Cora-Berliner-Str. 1,3350.0,2.0,70.0,Mitte,over 3000
+https://www.immowelt.de/expose/27zbf5x,Cora-Berliner-Str. 1,2750.0,2.0,66.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/27fhf5x,Cora-Berliner-Str. 1,2850.0,2.0,76.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/273gf5x,Cora-Berliner-Str. 1,2850.0,2.0,76.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/27wme5x,Cora-Berliner-Str. 1,3500.0,2.0,68.63,Mitte,over 3000
+https://www.immowelt.de/expose/2778f5x,Cora-Berliner-Str. 1,2750.0,2.0,66.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/27zye5x,Cora-Berliner-Str. 1,3150.0,2.0,60.0,Mitte,over 3000
+https://www.immowelt.de/expose/2793f5x,Cora-Berliner-Str. 1,3150.0,2.0,60.0,Mitte,over 3000
+https://www.immowelt.de/expose/27pne5x,Cora-Berliner-Str. 1,3500.0,2.0,68.63,Mitte,over 3000
+https://www.immowelt.de/expose/27y9e5x,Cora-Berliner-Str. 1,4400.0,2.0,83.0,Mitte,over 3000
+https://www.immowelt.de/expose/27z2d5x,Cora-Berliner-Str. 1,2650.0,2.0,62.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/275lb5x,Cora-Berliner-Str. 1,3350.0,2.0,70.0,Mitte,over 3000
+https://www.immowelt.de/expose/27mfd5x,Cora-Berliner-Str. 1,4400.0,2.0,83.0,Mitte,over 3000
+https://www.immowelt.de/expose/27r6d5x,Cora-Berliner-Str. 1,2650.0,2.0,62.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/25m7r5g,Geisbergstraße 31,1800.0,2.0,38.0,Schöneberg,1500 to 2000
+https://www.immowelt.de/expose/26t645m,Lützowstr. 111,2050.0,2.0,35.0,Tiergarten,2000 to 3000
+https://www.immowelt.de/expose/25qnq53,Am Köllnischen Park 17,2050.0,2.0,55.0,Mitte,2000 to 3000
+https://www.immowelt.de/expose/275jz5q,Eylauerstraße 13,3050.0,4.0,117.0,Kreuzberg,over 3000
+https://www.immowelt.de/expose/26b465g,Lützowstrasse 111b,2130.0,2.0,68.0,Tiergarten,2000 to 3000
+https://www.immowelt.de/expose/279t458,Markgrafendamm 36,2560.0,3.0,77.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/25s7q5p,Köpenicker Straße 194,1825.0,2.0,50.0,Kreuzberg,1500 to 2000
+https://www.immowelt.de/expose/26mar5y,Kurfürstenstrasse 136,2550.0,2.0,74.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/27bcc5r,Hohenzollerndamm 73A,1690.0,3.0,65.0,Schmargendorf,1500 to 2000
+https://www.immowelt.de/expose/27f8b5r,Kurfürstendamm 167-168,1510.0,1.0,36.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/279wg5n,Krossener Str. 11A,2490.0,4.0,93.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/27wkb5r,Schlierseestraße 2,2271.8,3.0,122.8,Grünau,2000 to 3000
+https://www.immowelt.de/expose/27d2g5n,Schlierseestraße 2,2079.4,3.0,112.4,Grünau,2000 to 3000
+https://www.immowelt.de/expose/27z355n,Bendastraße 23,2390.0,4.0,104.0,Neukölln,2000 to 3000
+https://www.immowelt.de/expose/27jyq5l,Friedrichstraße 215,1990.0,2.0,65.0,Kreuzberg,1500 to 2000
+https://www.immowelt.de/expose/27utq5l,Lietzenburger Str. 56,1700.0,1.0,38.0,Charlottenburg,1500 to 2000
+https://www.immowelt.de/expose/27t285k,Schöneberg,2750.0,2.0,130.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/27fbp5g,Bleibtreustraße 38,4185.0,4.0,174.28,Charlottenburg,over 3000
+https://www.immowelt.de/expose/27fl75g,Charlottenburg,6000.0,4.0,165.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/27sup5e,Staaken,951.84,2.0,59.49,Staaken,600 to 1000
+https://www.immowelt.de/expose/27p8p5e,Staaken,1473.92,3.0,92.12,Staaken,1000 to 1500
+https://www.immowelt.de/expose/27ymj5e,Quartiersweg 4,912.98,1.5,41.0,Schöneberg,600 to 1000
+https://www.immowelt.de/expose/27mkj5e,Quartiersweg 6,874.29,1.0,30.0,Schöneberg,600 to 1000
+https://www.immowelt.de/expose/27xfj5e,Quartiersweg 6,638.29,1.0,22.01,Schöneberg,600 to 1000
+https://www.immowelt.de/expose/26xjf55,Gervinusstraße 19A,3730.0,4.0,134.0,Charlottenburg,over 3000
+https://www.immowelt.de/expose/2763m56,Knesebeckstraße 98A,2540.0,3.0,94.0,Charlottenburg,2000 to 3000
+https://www.immowelt.de/expose/27yul56,Dennewitzstraße 40,2340.0,2.0,60.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/26wbw5t,Genthiner Str. 51,2850.0,2.0,74.0,Tiergarten,2000 to 3000
+https://www.immowelt.de/expose/268vv5t,Kollwitzstraße 19,1550.0,1.0,40.0,Prenzlauer Berg,1500 to 2000
+https://www.immowelt.de/expose/27mrm5v,Pufendorfstraße 4,2300.0,2.0,55.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/26y8l5d,Spandau,2407.0,5.0,128.0,Spandau,2000 to 3000
+https://www.immowelt.de/expose/26mxk5d,Spandau,1340.0,2.0,72.0,Spandau,1000 to 1500
+https://www.immowelt.de/expose/26q7m58,Griegstrasse 00,3940.0,4.0,221.0,Grunewald,over 3000
+https://www.immowelt.de/expose/266hc56,Spandau,1757.0,4.0,95.0,Spandau,1500 to 2000
+https://www.immowelt.de/expose/2635f52,Kurfürstenstraße 41,3130.0,3.0,90.0,Tiergarten,over 3000
+https://www.immowelt.de/expose/265re52,Mühlenstraße 20,2140.0,2.0,53.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/25qy55r,Torstraße 225d,1690.0,1.0,48.0,Mitte,1500 to 2000
+https://www.immowelt.de/expose/26lv65a,Stellingdamm 3,2090.0,2.0,190.0,Köpenick,2000 to 3000
+https://www.immowelt.de/expose/2567u5l,Spichernstraße 6,1960.0,2.0,61.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/25v9t5k,Spichernstraße 9,1910.0,2.0,63.0,Wilmersdorf,1500 to 2000
+https://www.immowelt.de/expose/254nv5d,Mühlenstraße 20,2960.0,3.0,91.0,Friedrichshain,2000 to 3000
+https://www.immowelt.de/expose/24tqa5e,Kurfürstenstraße 41,2610.0,2.0,75.0,Tiergarten,2000 to 3000
+https://www.immowelt.de/expose/2545p56,Dennewitzstraße 40,2700.0,3.0,76.0,Schöneberg,2000 to 3000
+https://www.immowelt.de/expose/25b6p56,Schlüterstraße 66,1790.0,2.0,60.0,Charlottenburg,1500 to 2000
+https://www.immowelt.de/expose/24mln5l,Ahornallee 21,3300.0,3.0,95.0,Westend,over 3000
+https://www.immowelt.de/expose/24ze95c,Kreuzberg,3900.0,5.0,160.0,Kreuzberg,over 3000
+https://www.immowelt.de/expose/23n9r5x,Bärbel-Bohley-Ring 26,660.0,1.0,22.5,Gesundbrunnen,600 to 1000
+https://www.immowelt.de/expose/23wwg5s,Bärbel-Bohley-Ring 26,740.0,1.0,27.8,Gesundbrunnen,600 to 1000
+https://www.immowelt.de/expose/2z64f4z,Köpenicker Straße 43,1004.0,1.0,32.0,Mitte,1000 to 1500
+https://www.immowelt.de/expose/2z5te4z,Köpenicker Straße 43,750.0,1.0,20.0,Mitte,600 to 1000
+https://www.immowelt.de/expose/2zvn54c,Köpenicker Straße 43,750.0,1.0,20.0,Mitte,600 to 1000
+https://www.immowelt.de/expose/2yl8d4a,Unter den Eichen 96,859.0,1.0,24.0,Lichterfelde,600 to 1000
+https://www.immowelt.de/expose/2yu8n49,Unter den Eichen 96,969.0,1.0,35.0,Lichterfelde,600 to 1000
